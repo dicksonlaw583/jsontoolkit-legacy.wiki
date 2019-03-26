@@ -1,1 +1,6 @@
-Welcome to the jsontoolkit-legacy wiki!
+Welcome to the JSON Toolkit wiki!
+
+## Table of Contents
+
+- [Paths](Paths)
+- [Function Listings](Function-Listings)
